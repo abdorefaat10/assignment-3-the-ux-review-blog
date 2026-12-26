@@ -1,0 +1,904 @@
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  box-sizing: border-box;
+}
+.header {
+  background-color: #f8da43c4;
+
+  overflow: auto;
+  border-bottom: 5px solid black;
+}
+.container {
+  width: 95%;
+  margin: auto;
+}
+.nav {
+  width: 95%;
+  background-color: white;
+  border-radius: 20px;
+  border: 3px solid black;
+
+  position: fixed;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+}
+.header .nav .parent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 20px;
+}
+.header .nav .parent .left-nav {
+  font-weight: bold;
+  font-size: 30px;
+}
+.header .nav .parent .left-nav span {
+  color: rgb(204, 93, 41);
+}
+.header .nav .parent .cen-nav {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+
+}
+
+.header .nav .parent .cen-nav a {
+  text-decoration: none;
+  color: black;
+}
+.header .nav .parent .right-nav button {
+  border: 2px solid black;
+  border-radius: 15px;
+  padding: 10px;
+  background-color: #ecc607c4;
+  transition: 0.2s;
+  cursor: pointer;
+}
+.header .nav .parent .right-nav button:hover {
+  transform: translate(5px, 5px);
+}
+.header .nav .parent .cen-nav a:hover {
+  color: rgb(204, 93, 41);
+}
+.header .head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 110px;
+  padding: 0 10px;
+}
+.header .head .child2 {
+ 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+margin-bottom: 50px;
+}
+.header .container .head .child1 .tr {
+  background-color: black;
+  display: inline-block;
+  padding: 15px 20px;
+  color: white;
+  transform: rotate(-3deg);
+  box-shadow: 4px 4px 0 black;
+  margin-bottom: 20px;
+}
+.header .container .head .child1 h1 span {
+  display: block;
+  font-size: 65px;
+  font-weight: bold;
+  text-shadow: 3px 3px 0 #222;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+.b {
+  color: #df5e08;
+}
+.c {
+  color: #085edf;
+  margin-bottom: 20px;
+}
+.header .container .head .child1 p {
+  border: 2px solid black;
+  background-color: white;
+  font-size: 25px;
+  padding: 20px;
+  box-shadow: 4px 4px 0 black;
+  margin-bottom: 20px;
+}
+.header .container .head .child1 .button img {
+  width: 30px;
+}
+.header .container .head .child1 .button {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 40px;
+}
+
+.header .container .head .child1 .button button {
+  font-weight: bold;
+  font-size: 25px;
+  padding: 10px 10px;
+
+  border: 3px solid black;
+
+  cursor: pointer;
+
+  box-shadow: 5px 5px 0 black;
+
+  transition: 0.2s;
+}
+.read-btn {
+  background-color: black;
+
+  color: white;
+}
+
+.watch-btn {
+  background-color: #f5f5f5;
+
+  color: black;
+}
+
+.header .container .head .child1 .button button:hover {
+  transform: translate(5px, 5px);
+
+  box-shadow: 0 0 0 black;
+}
+.header .container .head .child2 .ph {
+  position: relative;
+  
+}
+.header .container .head .child2 img {
+  width: 90%;
+  position: relative;
+  border: 4px solid black;
+  margin: auto;
+  display: block;
+  flex-wrap: wrap;
+  box-shadow: 4px 4px 0 5px black;
+  transform: rotate(4deg);
+  transition: 0.2s;
+}
+.f {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background-color: #e34b45;
+  color: white;
+  border: 3px solid black;
+  padding: 15px 25px;
+  font-weight: bold;
+  transform: rotate(8deg);
+  z-index: 2;
+  box-shadow: 4px 4px 0 black;
+}
+.header .container .head .child2 .ph:hover {
+  transform: translate(-3px, -3px);
+}
+.lat {
+  background-color: #e1e1e1;
+ 
+  border-bottom: 5px solid black;
+}
+.lat .parent {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+   align-items: flex-start;
+  padding: 50px 20px 4px 20px;
+  background-color: #e1e1e1;
+ 
+}
+.lat .container .parent .child2 {
+
+position: sticky;
+top: 50px;
+height: fit-content;
+}
+.lat .parent .child1 .h {
+  display: flex;
+  justify-content: space-between;
+}
+.lat .parent .child1 .h .fr {
+  background-color: black;
+  display: inline-block;
+  padding: 25px 10px;
+  color: white;
+  transform: rotate(3deg);
+  box-shadow: 4px 4px 0 black;
+}
+.lat .parent .child1 .h h1 {
+  display: inline-block;
+  font-size: 30px;
+  font-weight: bold;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+.lat .parent .child1 .shbox{
+box-shadow: 5px 5px 0 black;
+background-color: black;}
+.lat .parent .child1 .new {
+  border: 6px solid black;
+  background-color: white;
+  font-size: 25px;
+  padding: 20px;
+  
+  margin-top: 30px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  transition: 0.2s;
+}
+.lat .parent .child1 .new img {
+  width: 150px;
+}
+.lat .parent .child1 .new .n {
+  position: relative;
+  width: 150px;
+  padding: 10px 10px;
+  margin-top: 10px;
+}
+.lat .parent .child1 .new .nn {
+  position: absolute;
+  top: -10px;
+  right: -13px;
+  background-color: #e34b45;
+  color: white;
+  border: 3px solid black;
+  padding: 2px 4px;
+  transform: rotate(8deg);
+  z-index: 2;
+}
+.lat .parent .child1 .new .n2n {
+  transform: rotate(-8deg);
+  background-color: #45c3e3;
+}
+.lat .parent .child1 .new .n3n {
+  transform: rotate(20deg);
+  background-color: #b645e3;
+}
+.lat .parent .child1 .new .n2 {
+  margin-left: 20px;
+  width: 70%;
+}
+.lat .parent .child1 .new .nn2 {
+  background-color: #f0ed3f;
+  display: inline-block;
+  color: black;
+  border: 3px solid black;
+  padding: 1px 2px;
+  box-shadow: 2px 2px 0 black;
+  font-weight: bold;
+  font-size: 15px;
+}
+.lat .parent .child1 .new .nn44 {
+  background-color: #27cf89;
+}
+.lat .parent .child1 .new .nn33 {
+  background-color: #cf276d;
+}
+.lat .parent .child1 .new .n2 p {
+  font-size: 20px;
+}
+.lat .parent .child1 .new .n2 h2 {
+  font-size: 20px;
+}
+.post-info {
+
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.info-item {
+padding-inline: 8px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+.info-item img {
+  width: 14px ;
+  height: 14px;
+  object-fit: contain;
+}
+
+.info-item span {
+  font-size: 16px;
+  font-weight: bold;
+}
+.info-item .h {
+  color: red;
+}
+.lat .parent .child1 button {
+  font-weight: bold;
+  font-size: 25px;
+  padding: 10px 10px;
+
+  border: 3px solid black;
+
+  cursor: pointer;
+  display: block;
+  margin: auto;
+  box-shadow: 5px 5px 0 black;
+
+  transition: 0.2s;
+  background-color: black;
+  margin-bottom: 50px;
+  margin-top: 30px;
+  color: white;
+}
+.lat .parent .child1 .shbox:hover .new h2 {
+    color: red;
+    transition: 0.3s;
+}
+.lat .parent .child1 .shbox:hover .new .h222 {
+    color: rgb(0, 204, 255);
+    transition: 0.3s;
+}
+.lat .parent .child1 .shbox:hover .new .h333 {
+    color: rgb(204, 0, 255);
+    transition: 0.3s;
+}
+.lat .parent .child1 .shbox:hover .new {
+  transform: translate(-2px, -2px);
+
+}
+.lat .parent .child1 button:hover {
+  transform: translate(3px, 3px);
+
+  box-shadow: 0 0 0 black;
+}
+
+.lat .parent .child2 .new {
+  border: 3px solid black;
+  background-color: white;
+  font-size: 15px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  padding: 5px 20px;
+  box-shadow: 4px 4px 0 black;
+  margin-bottom: 20px;
+}
+
+.lat .parent .child2 .new h1 {
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.lat .parent .child2 .new .trend-item {
+ 
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.lat .parent .child2 .new .number {
+    float: left;
+    font-size: 40px;
+    font-weight: bold;
+    margin-right: 15px;
+}
+
+.red {
+    color: #e74b4b;
+}
+
+.blue {
+    color: #2589d8;
+}
+
+.purple {
+    color: #9665d9;
+}
+
+
+.lat .parent .child2 .new .trend-info h2 {
+    font-size: 18px;
+    margin: 0 0 8px;}
+
+.lat .parent .child2 .new .trend-info p {
+    font-size: 12px;
+    color: #333;
+    margin: 0;
+}
+.lat .parent .child2 .new .h22:hover {
+  color: red;
+}
+.lat .parent .child2 .new .h222:hover {
+  color:rgb(0, 92, 128);
+}
+.lat .parent .child2 .new .h2222:hover {
+  color:purple;
+}
+.lat .parent .child2 .new .el{
+ border: 3px solid black;
+  background-color: rgb(173, 166, 126);
+  font-size: 15px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  padding: 0px 10px;
+  margin-bottom: 20px;
+  transition: 0.2s;
+  cursor: pointer;
+}
+.lat .parent .child2 .new .el2{
+  background-color: rgb(126, 173, 153);
+
+}
+.lat .parent .child2 .new .el3{
+  background-color: rgb(212, 141, 185);
+
+}
+.lat .parent .child2 .new .el4{
+  background-color: rgb(126, 173, 153);
+
+}
+.lat .parent .child2 .new .el5{
+  background-color: rgb(187, 116, 201);
+
+}
+.lat .parent .child2 .new .el1:hover {
+  transform: translate(-3px, -3px);
+background-color: #f0ed3f;
+  box-shadow: 4px 4px 0 black;
+}
+.lat .parent .child2 .new .el2:hover {
+  transform: translate(-3px, -3px);
+background-color: #35a75b;
+  box-shadow: 4px 4px 0 black;
+}
+.lat .parent .child2 .new .el3:hover {
+  transform: translate(-3px, -3px);
+background-color: #993868;
+  box-shadow: 4px 4px 0 black;
+}
+.lat .parent .child2 .new .el4:hover {
+  transform: translate(-3px, -3px);
+background-color: #31a7a1;
+  box-shadow: 4px 4px 0 black;
+}
+.lat .parent .child2 .new .el5:hover {
+  transform: translate(-3px, -3px);
+background-color: #80588b;
+  box-shadow: 4px 4px 0 black;
+}
+.meet {
+  background-color: #ecc205;
+ 
+  border-bottom: 5px solid black;
+  overflow: auto;
+}
+
+.meet .container{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    font-size: larger;
+
+}
+.meet .container .pp{
+    color: #333;
+}
+.meet .container .d{
+    width: 100px;
+    height: 5px;
+    background-color: black;
+    display: inline-block;
+}
+.meet .parent {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+   align-items: flex-start;
+  padding:  4px 20px;
+ 
+}
+.meet .parent .child img{
+    width: 100px;
+    border: 3px solid black;
+    display: block;
+    
+}
+.meet .parent .child .po{
+    width: 50px;
+    padding: 10px;
+    margin-right: 15px;
+     margin-top: px;
+    border: 1px solid black;
+    background-color: black;
+    transition: 0.2s;
+   cursor: pointer;
+   margin-bottom: 10px;
+}
+.meet .parent .child h2{
+    margin: 10px 0 0 0;
+    color: black;
+    transition: 0.3s;
+    display: block;
+}
+.meet .parent .child h6{
+    margin: 0;
+    color: #333;
+}
+.meet .parent .child p{
+font-size: 20px;
+color: black;
+}
+.meet .parent .child{
+   
+    position: relative;
+ height: 500px;
+  border: 6px solid black;
+  font-size: 25px;
+  padding: 15px;
+  box-shadow: 4px 4px 0 black;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  transition: 0.2s;
+  justify-content: center;
+  align-items: center;
+}
+.meet .parent .a{
+    background-color: #e794be;
+}
+.meet .parent .b{
+    background-color: #94e7dc;
+}
+.meet .parent .c{
+    background-color: #e794be;
+}
+.meet .parent .child .f{
+  position: absolute;
+  font-size: 15px;
+  top: 10px;
+  right: 13px;
+  background-color: #e34b45;
+  color: white;
+  border: 2px solid black;
+  padding: 2px 4px;
+  transform: rotate(8deg);
+  z-index: 2;
+}
+.meet .parent .child .v{
+  position: absolute;
+  font-size: 15px;
+  top: 10px;
+  right: 13px;
+  background-color: #b645e3;
+  color: white;
+  border: 2px solid black;
+  padding: 2px 4px;
+  transform: rotate(30deg);
+  z-index: 2;
+}
+.meet .parent .child .l{
+  position: absolute;
+  font-size: 15px;
+  top: 10px;
+  right: 13px;
+  background-color: #45c3e3;
+  color: white;
+  border: 2px solid black;
+  padding: 2px 4px;
+  transform: rotate(-8deg);
+  z-index: 2;
+}
+.meet .container .parent .child:hover {
+  transform: translate(-3px, -3px);
+}
+.meet .container .parent .a:hover h2 {
+  color: #e34b45;
+}
+.meet .container .parent .b:hover h2 {
+  color: #45c3e3;
+}
+.meet .container .parent .c:hover h2 {
+  color: #b645e3;
+}
+.meet .container .parent .child .po:hover {
+  transform: scale(1.1);
+  box-shadow: 3px 3px 0 black;
+}
+.meet .container .parent .child .ph:hover {
+  background-color: #45c3e3;
+  border: 2px solid black;
+}
+.meet .container .parent .child .phh:hover {
+  background-color: #4555e3;
+  border: 2px solid black;
+}
+.meet .container .parent .child .phhh:hover {
+  background-color: #e345c9;
+  border: 2px solid black;
+}
+.jo {
+  background-color: #e1e1e1;
+ 
+  border-bottom: 5px solid black;
+  overflow: auto;
+}
+
+.jo .container .co{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    font-size: larger;
+
+}
+.jo .container .co .pp{
+    color: #333;
+}
+.jo .container .co .d{
+    width: 100px;
+    height: 5px;
+    background-color: black;
+    display: inline-block;
+}
+.jo .parent {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+   align-items: flex-start;
+  padding:  4px 20px;
+  margin-top: 40px;
+  margin-bottom: 40px;
+ 
+}
+
+.jo .parent .child .da{
+ width: 100%;
+  border: 4px solid black;
+  font-size: 25px;
+  padding: 15px;
+  box-shadow: 4px 4px 0 black;
+  margin-top: 10px;
+  margin-bottom: 30px;
+  background-color: white;
+  float: left;
+}
+.jo .parent .child .ch img{
+width: 50px;
+float: left;
+background-color: red;
+border: 2px solid black;
+margin-right: 10px;
+}
+.jo .parent .child .ch p{
+    font-size: 18px;
+   margin: 0;
+   height: 50px;
+   display: table-cell;
+   vertical-align: middle;
+   
+
+}
+.jo .parent .child .ch{
+    margin-bottom: 20px;
+    width: 100%;
+    overflow: auto;
+}
+.jo .parent .child .cj img{
+width: 50px;
+float: left;
+background-color: rgb(0, 225, 255);
+border: 2px solid black;
+margin-right: 10px;
+}
+.jo .parent .child .cj p{
+    font-size: 18px;
+   margin: 0;
+   height: 50px;
+   display: table-cell;
+   vertical-align: middle;
+   
+
+}
+.jo .parent .child .cj{
+    margin-bottom: 20px;
+    width: 100%;
+    overflow: auto;
+}
+.jo .parent .child .cc img{
+width: 50px;
+float: left;
+background-color: purple;
+border: 2px solid black;
+margin-right: 10px;
+}
+.jo .parent .child .cc p{
+    font-size: 18px;
+   margin: 0;
+   height: 50px;
+   display: table-cell;
+   vertical-align: middle;
+   
+
+}
+.jo .parent .child .cc{
+    margin-bottom: 20px;
+    width: 100%;
+    overflow: auto;
+}
+.jo .parent .child .cd img{
+width: 50px;
+float: left;
+background-color: green;
+border: 2px solid black;
+margin-right: 10px;
+}
+.jo .parent .child .cd p{
+    font-size: 18px;
+   margin: 0;
+   height: 50px;
+   display: table-cell;
+   vertical-align: middle;
+   
+
+}
+.jo .parent .child .cd{
+    margin-bottom: 20px;
+    width: 100%;
+    overflow: auto;
+}
+ .jo .parent .child1 button {
+  font-weight: bold;
+  font-size: 25px;
+  padding: 10px 10px;
+
+  border: 3px solid black;
+
+  cursor: pointer;
+  box-shadow: 5px 5px 0 black;
+
+  transition: 0.2s;
+  background-color: black;
+  margin-bottom: 50px;
+  margin-top: 30px;
+  color: white;
+} 
+.jo .container .parent .child1 button img {
+  width: 30px;
+}
+.jo .parent .child2{
+  border: 4px solid black;
+  padding: 15px;
+  box-shadow: 4px 4px 0 black;
+  margin-top: 10px;
+  margin-bottom: 30px;
+  background-color: white;
+}
+.jo .parent .child2 .a{
+  border: 2px solid black;
+margin-bottom: 25px;
+padding: 5px 10px;
+background-color: mistyrose;}
+.jo .parent .child2 .a .sp{
+    margin-bottom: 20px;
+}
+.jo .parent .child2 .a .sp img{
+    width: 50px;
+    border: 2px solid black;
+}
+.jo .parent .child2 .a .sss {
+    float: left;
+    margin-right: 15px;
+}
+.jo .parent .child2 .a .sp h2{
+    font-size: 18px;
+    margin: 0 0 8px;}
+
+.jo .parent .child2 .a .sp p {
+    font-size: 12px;
+    color: #333;
+    margin: 0;
+}
+.jo .parent .child1 button:hover {
+    transform: translate(3px, 3px);
+    box-shadow: 0 0 0 black;
+}
+.dj {
+  background-color:black;
+overflow: auto;}
+.dj .container .parent{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    }
+    .dj .container .parent .child{
+        color: white;
+        margin-top: 50px; 
+    }
+    .dj .container .parent .child .left-t img{
+        width: 50px;
+        background-color: white;
+        padding: 10px;
+}
+.dj .parent .child .left-t {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+   .dj .container .ppp{
+        display: flex;
+        justify-content: space-between;
+    }
+    .dj .container .ppp .p1 p{
+        color: white;
+    }
+    .dj .container .ppp .p2 p{
+        color: white;
+        display: inline-block;
+        margin-right: 15px;
+    }
+    .dj .container .parent .child .p .bu{
+        width: 90%;
+        margin: auto;
+    }
+.dj .container .parent .child .p input {
+width: 100%; 
+height: 50px;
+ background-color: transparent;
+ border: 2px solid white;
+padding-left: 30px;
+box-sizing: border-box;
+color: white;
+font-size: 20px;
+margin-bottom: 10px;
+
+}
+
+    .dj .container .parent .child .p button{
+  font-weight: bold;
+  font-size: 20px;
+  padding: 10px 10px;
+  width: 100%;
+  border: 3px solid transparent;
+
+  cursor: pointer;
+  transition: 0.2s;
+  background-color: yellow;
+  margin-bottom: 50px;
+  margin-top: 10px;
+  color: black;
+} 
+    .dj .parent .child .p .bu button:hover {
+    transform: translate(3px, 3px);
+   
+}
+.dj .parent .child .p .bu input:focus{
+    border: 2px solid yellow;
+    outline: none;
+
+}
+.dj .parent .child .p a:hover{
+    color: yellow;
+    cursor: pointer;
+}
+.dj .ppp .p2 a:hover{
+    color: yellow;
+    cursor: pointer;
+}
+.dj .parent .child .p a{
+    text-decoration: none;
+    color: white;
+}
+.dj .ppp .p2 a{
+    text-decoration: none;
+    color: white;
+}
+@media (max-width: 850px){
+ .right-nav{
+    display:none;
+  }
+  
+ .header .parent .cen-nav{
+    display:none !important;
+  }
+}
+
